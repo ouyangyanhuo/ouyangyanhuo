@@ -7,7 +7,7 @@
 
 You can call me Magneto(万磁王).
 
-I am a boy who come from Sichuan Province in PRC,When I came this world already 19 years。
+I am a boy who come from Sichuan Province in PRC,When I came this world already 20 years。
 
 I just a common people.
 
