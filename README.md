@@ -50,17 +50,17 @@ I'm a **21-year-old** developer from **Sichuan, China**, just an ordinary guy wh
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,py,ts,js,pytorch,linux&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,py,ts,js,pytorch,linux&theme=light" />
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,py,ts,js,pytorch,linux" alt="Languages, Systems & AI" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cpy%2Cts%2Cjs%2Cpytorch%2Clinux&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cpy%2Cts%2Cjs%2Cpytorch%2Clinux&theme=light" />
+  <img src="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cpy%2Cts%2Cjs%2Cpytorch%2Clinux" alt="Languages, Systems & AI" />
 </picture>
 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vue,nextjs,nodejs,tailwind,docker,git,vscode&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,vue,nextjs,nodejs,tailwind,docker,git,vscode&theme=light" />
-  <img src="https://skillicons.dev/icons?i=react,vue,nextjs,nodejs,tailwind,docker,git,vscode" alt="Full-Stack & DevOps" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cvue%2Cnextjs%2Cnodejs%2Ctailwind%2Cdocker%2Cgit%2Cvscode&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cvue%2Cnextjs%2Cnodejs%2Ctailwind%2Cdocker%2Cgit%2Cvscode&theme=light" />
+  <img src="https://skillicons.dev/icons?i=react%2Cvue%2Cnextjs%2Cnodejs%2Ctailwind%2Cdocker%2Cgit%2Cvscode" alt="Full-Stack & DevOps" />
 </picture>
 
 </div>
