@@ -1,51 +1,55 @@
-<svg width="1660" height="882" xmlns="http://www.w3.org/2000/svg">
- <g>
-  <title>background</title>
-  <path y="-1" x="-1" class="UIkBPXCd_0" d="m-1,-1l1662,0l0,884l-1662,0l0,-884z" fill="none" id="canvas_background" height="884" width="1662"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" width="920" height="240" fill="none">
+  <defs>
+    <linearGradient id="accentGrad" x1="184" y1="176" x2="756" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d25b6f" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#d25b6f" stop-opacity="0.9"/>
+      <stop offset="66%" stop-color="#d76274" stop-opacity="0.92"/>
+      <stop offset="92%" stop-color="#d76274" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#d76274" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
 
- <g>
-  <title>Layer 1</title>
-  <!-- M -->
-  <path class="UIkBPXCd_1" d="m319.04138,219.86328l-0.44995,277.45765" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_83" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_2" d="m224.80719,358.69439l286.7563,0" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_88" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none" transform="rotate(70 368.18533325195307,358.6943969726563) " stroke="#000"/>
-  <path class="UIkBPXCd_3" d="m407.49142,487.36663l43,0" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_93" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none" stroke="#000"/>
-  <path class="UIkBPXCd_4" d="m346.80719,358.69439l286.7563,0" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_92" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none" transform="rotate(-70 490.1853332519532,358.69439697265625) " stroke="#000"/>
-  <path class="UIkBPXCd_5" d="m540.04138,219.86328l-0.44995,277.45765" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_82" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <!-- a -->
-  <path class="UIkBPXCd_6" d="m623.24067,311.94053l-43.23696,189.50836" fill="none" stroke-width="20.5" stroke-opacity="null" fill-opacity="null" id="svg_4" stroke-linejoin="null" stroke-linecap="null" transform="rotate(3.1183218955993652 601.6221923828118,406.6947021484366) " stroke="#000000"/>
-  <path class="UIkBPXCd_7" d="m630.53385,320.31641l43.99999,177.00001" fill="none" stroke-width="20.5" stroke-opacity="null" fill-opacity="null" id="svg_5" stroke-linejoin="null" stroke-linecap="null" stroke="#000000"/>
-  <!-- g -->
-  <path class="UIkBPXCd_8" d="m692.49139,487.1298l43.2,0" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_123" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_9" d="m703.04134,313.13673l-0.44996,183.1842" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_122" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_10" d="m694.49139,322.36663l100,0" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_120" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_11" d="m784.49139,314.8999l0,347.23683" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_121" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_12" d="m737.29139,651.94561l51.3,0" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_124" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <!-- n -->
-  <path class="UIkBPXCd_13" d="m814.04135,313.13673l-0.44995,183.1842" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_125" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_14" d="m804.4914,323.36663l100.00001,0" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_126" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_15" d="m896.04136,313.13673l-0.44995,183.1842" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_127" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <!-- e -->
-  <path class="UIkBPXCd_16" d="m1006.04138,460.13674l-0.44996,36" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_133" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_17" d="m914.49142,484.36665l100,0" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_132" fill-opacity="null" stroke-opacity="null" stroke-width="25.5" fill="none"/>
-  <path class="UIkBPXCd_18" d="m924.04137,314.13673l-0.44996,183.1842" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_128" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_19" d="m915.49142,323.36663l100,0" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_129" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_20" d="m914.49142,388.36664l100,0" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_130" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_21" d="m1006.04138,314.13673l-0.44996,82" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_131" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <!-- t -->
-  <path class="UIkBPXCd_22" d="m1025.49143,323.36663l105.99996,0" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_134" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_23" d="m1079.04138,256.13673l-0.44995,241.1842" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_135" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <!-- o -->
-  <path class="UIkBPXCd_24" d="m1150.04108,314.13673l-0.44996,183.1842" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_60" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_25" d="m1313.04108,314.13673l-0.44996,183.1842" stroke="#000" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_62" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none"/>
-  <path class="UIkBPXCd_26" d="m1150.04108,314.13673l-0.44996,183.1842" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_70" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none" stroke="#000"/>
-  <path class="UIkBPXCd_27" d="m1313.04108,314.13673l-0.44996,183.1842" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_72" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none" stroke="#000"/>
-  <path class="UIkBPXCd_28" d="m1268.04108,359.86328l-0.44996,83.45765" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_75" fill-opacity="null" stroke-opacity="null" stroke-width="10.5" fill="none" stroke="#000"/>
-  <path class="UIkBPXCd_29" d="m1232.04108,322.86328l-0.44996,83.45765" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_77" fill-opacity="null" stroke-opacity="null" stroke-width="10.5" fill="none" stroke="#000" transform="rotate(90 1231.8161621093752,364.59210205078136) "/>
-  <path class="UIkBPXCd_30" d="m1195.04108,359.86328l-0.44996,83.45765" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_78" fill-opacity="null" stroke-opacity="null" stroke-width="10.5" fill="none" stroke="#000"/>
-  <path class="UIkBPXCd_31" d="m1232.04108,397.86328l-0.44996,83.45765" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_79" fill-opacity="null" stroke-opacity="null" stroke-width="10.5" fill="none" stroke="#000" transform="rotate(90 1231.8161621093752,439.59210205078136) "/>
-  <path class="UIkBPXCd_32" d="m1232.04108,232.13673l-0.44996,183.1842" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_80" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none" stroke="#000" transform="rotate(90 1231.8161621093752,323.72882080078136) "/>
-  <path class="UIkBPXCd_33" d="m1232.04108,396.13673l-0.44996,183.1842" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_81" fill-opacity="null" stroke-opacity="null" stroke-width="20.5" fill="none" stroke="#000" transform="rotate(90 1231.8161621093752,487.72882080078136) "/>
- </g>
- <style data-made-with="vivus-instant">.UIkBPXCd_0{stroke-dasharray:5092 5094;stroke-dashoffset:5093;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_1{stroke-dasharray:278 280;stroke-dashoffset:279;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_2{stroke-dasharray:287 289;stroke-dashoffset:288;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_3{stroke-dasharray:43 45;stroke-dashoffset:44;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_4{stroke-dasharray:287 289;stroke-dashoffset:288;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_5{stroke-dasharray:278 280;stroke-dashoffset:279;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_6{stroke-dasharray:195 197;stroke-dashoffset:196;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_7{stroke-dasharray:183 185;stroke-dashoffset:184;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_8{stroke-dasharray:44 46;stroke-dashoffset:45;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_9{stroke-dasharray:184 186;stroke-dashoffset:185;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_10{stroke-dasharray:100 102;stroke-dashoffset:101;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_11{stroke-dasharray:348 350;stroke-dashoffset:349;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_12{stroke-dasharray:52 54;stroke-dashoffset:53;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_13{stroke-dasharray:184 186;stroke-dashoffset:185;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_14{stroke-dasharray:100 102;stroke-dashoffset:101;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_15{stroke-dasharray:184 186;stroke-dashoffset:185;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_16{stroke-dasharray:37 39;stroke-dashoffset:38;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_17{stroke-dasharray:100 102;stroke-dashoffset:101;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_18{stroke-dasharray:184 186;stroke-dashoffset:185;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_19{stroke-dasharray:100 102;stroke-dashoffset:101;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_20{stroke-dasharray:100 102;stroke-dashoffset:101;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_21{stroke-dasharray:83 85;stroke-dashoffset:84;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_22{stroke-dasharray:106 108;stroke-dashoffset:107;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_23{stroke-dasharray:242 244;stroke-dashoffset:243;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_24{stroke-dasharray:184 186;stroke-dashoffset:185;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_25{stroke-dasharray:184 186;stroke-dashoffset:185;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_26{stroke-dasharray:184 186;stroke-dashoffset:185;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_27{stroke-dasharray:184 186;stroke-dashoffset:185;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_28{stroke-dasharray:84 86;stroke-dashoffset:85;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_29{stroke-dasharray:84 86;stroke-dashoffset:85;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_30{stroke-dasharray:84 86;stroke-dashoffset:85;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_31{stroke-dasharray:84 86;stroke-dashoffset:85;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_32{stroke-dasharray:184 186;stroke-dashoffset:185;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}.UIkBPXCd_33{stroke-dasharray:184 186;stroke-dashoffset:185;animation:UIkBPXCd_draw 3500ms ease-out 0ms forwards;}@keyframes UIkBPXCd_draw{100%{stroke-dashoffset:0;}}@keyframes UIkBPXCd_fade{0%{stroke-opacity:1;}94.8051948051948%{stroke-opacity:1;}100%{stroke-opacity:0;}}</style>
+  <style>
+    .ink { stroke: #4e91ad; }
+    .subtitle {
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      letter-spacing: 3.2px;
+      fill: #586a84;
+      animation: riseIn 0.8s ease-out 4.05s both;
+    }
+    .slash { fill: #c94c63; }
+    @media (prefers-color-scheme: dark) {
+      .ink { stroke: #8fd6da; }
+      .subtitle { fill: #a0b1cf; }
+      .slash { fill: #d25b6f; }
+    }
+    .pen { stroke-dasharray: 102 106; }
+    .stroke-m     { animation: draw 1.25s cubic-bezier(0.37, 0, 0.22, 1) 0.15s both; }
+    .stroke-a     { animation: draw 0.48s cubic-bezier(0.37, 0, 0.22, 1) 1.32s both; }
+    .stroke-gnet  { animation: draw 1.55s cubic-bezier(0.37, 0, 0.22, 1) 1.74s both; }
+    .stroke-o     { animation: draw 0.46s cubic-bezier(0.37, 0, 0.22, 1) 3.22s both; }
+    .stroke-tbar  { animation: draw 0.30s cubic-bezier(0.25, 0.8, 0.25, 1) 3.62s both; }
+    .stroke-swash { animation: draw 0.72s cubic-bezier(0.22, 1, 0.36, 1) 3.85s both; }
+    .seal         { animation: popIn 0.55s ease-out 4.15s both; }
+
+    @keyframes draw   { 0% { opacity: 0; stroke-dashoffset: 104; } 1% { opacity: 1; } 100% { opacity: 1; stroke-dashoffset: 0; } }
+    @keyframes popIn  { 0% { opacity: 0; transform: scale(0.85); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes riseIn { 0% { opacity: 0; transform: translateY(5px); } 100% { opacity: 0.92; transform: translateY(0); } }
+  </style>
+
+  <g class="ink" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+    <path pathLength="100" class="pen stroke-m" d="M 148 130 C 165 121, 192 74, 218 42 C 210 78, 196 120, 188 144 C 206 110, 242 62, 276 54 C 272 82, 262 112, 256 134 C 276 100, 306 66, 328 62 C 324 90, 312 124, 310 141 C 309 149, 326 144, 344 130"/>
+    <path pathLength="100" class="pen stroke-a" d="M 404 104 C 394 90, 365 92, 355 116 C 347 135, 362 148, 381 142 C 395 137, 403 120, 407 102 C 403 120, 397 134, 399 142 C 401 148, 415 144, 432 128"/>
+    <path pathLength="100" class="pen stroke-gnet" d="M 480 104 C 470 90, 442 92, 432 116 C 424 134, 438 147, 456 142 C 470 138, 478 120, 482 102 C 474 132, 466 164, 454 185 C 444 199, 424 195, 424 181 C 424 165, 452 150, 504 124 C 512 115, 518 102, 520 97 C 514 114, 508 130, 504 142 C 515 120, 533 97, 548 97 C 559 97, 553 120, 547 140 C 545 147, 558 146, 574 130 C 589 120, 612 109, 611 98 C 610 88, 590 89, 579 109 C 569 128, 580 146, 601 143 C 616 141, 628 131, 638 118 C 648 99, 659 74, 668 54 C 659 83, 646 118, 642 138 C 640 147, 656 146, 675 130"/>
+    <path pathLength="100" class="pen stroke-o" d="M 726 104 C 716 90, 688 92, 679 116 C 672 135, 687 148, 707 142 C 723 137, 732 118, 726 104 C 722 96, 735 108, 756 97"/>
+    <path pathLength="100" class="pen stroke-tbar" stroke-width="4.0" d="M 630 81 C 656 76, 686 71, 718 68"/>
+  </g>
+
+  <path pathLength="100" class="pen stroke-swash" d="M 184 176 C 310 160, 515 158, 756 164" stroke="url(#accentGrad)" stroke-width="2.6" stroke-linecap="round"/>
+  <circle class="seal" cx="769" cy="134" r="3.4" fill="#d25b6f"/>
+
+  <text x="460" y="220" text-anchor="middle" class="subtitle">
+    FULL-STACK ENGINEER <tspan class="slash">/</tspan> AI &amp; ALGORITHMS <tspan class="slash">/</tspan> SICHUAN, CHINA
+  </text>
 </svg>

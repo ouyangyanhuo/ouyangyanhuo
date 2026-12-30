@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" width="920" height="240" fill="none">
+  <defs>
+    <!-- Aqua-mint hair gradient extracted from character art (Dark Theme) -->
+    <linearGradient id="inkDark" x1="145" y1="45" x2="765" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9bdce2"/>
+      <stop offset="55%" stop-color="#8fd6da"/>
+      <stop offset="100%" stop-color="#6aa8cf"/>
+    </linearGradient>
+
+    <!-- Tie crimson-rose calligraphic underline swash -->
+    <linearGradient id="accentDark" x1="184" y1="176" x2="756" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d25b6f" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#d25b6f" stop-opacity="0.9"/>
+      <stop offset="66%" stop-color="#d76274" stop-opacity="0.95"/>
+      <stop offset="92%" stop-color="#d76274" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#d76274" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .pen {
+      stroke-dasharray: 102 106;
+    }
+    .stroke-m     { animation: draw 1.25s cubic-bezier(0.37, 0, 0.22, 1) 0.15s both; }
+    .stroke-a     { animation: draw 0.48s cubic-bezier(0.37, 0, 0.22, 1) 1.32s both; }
+    .stroke-gnet  { animation: draw 1.55s cubic-bezier(0.37, 0, 0.22, 1) 1.74s both; }
+    .stroke-o     { animation: draw 0.46s cubic-bezier(0.37, 0, 0.22, 1) 3.22s both; }
+    .stroke-tbar  { animation: draw 0.30s cubic-bezier(0.25, 0.8, 0.25, 1) 3.62s both; }
+    .stroke-swash { animation: draw 0.72s cubic-bezier(0.22, 1, 0.36, 1) 3.85s both; }
+    .seal {
+      animation: popIn 0.55s ease-out 4.15s both;
+    }
+    .subtitle {
+      font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      letter-spacing: 3.2px;
+      fill: #a0b1cf;
+      animation: riseIn 0.8s ease-out 4.05s both;
+    }
+    .slash {
+      fill: #d25b6f;
+    }
+
+    @keyframes draw   { 0% { opacity: 0; stroke-dashoffset: 104; } 1% { opacity: 1; } 100% { opacity: 1; stroke-dashoffset: 0; } }
+    @keyframes popIn  { 0% { opacity: 0; transform: scale(0.85); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes riseIn { 0% { opacity: 0; transform: translateY(5px); } 100% { opacity: 0.92; transform: translateY(0); } }
+  </style>
+
+  <!-- Flowing handwritten calligraphy -->
+  <g stroke="url(#inkDark)" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+    <path pathLength="100" class="pen stroke-m" d="M 148 130 C 165 121, 192 74, 218 42 C 210 78, 196 120, 188 144 C 206 110, 242 62, 276 54 C 272 82, 262 112, 256 134 C 276 100, 306 66, 328 62 C 324 90, 312 124, 310 141 C 309 149, 326 144, 344 130"/>
+    <path pathLength="100" class="pen stroke-a" d="M 404 104 C 394 90, 365 92, 355 116 C 347 135, 362 148, 381 142 C 395 137, 403 120, 407 102 C 403 120, 397 134, 399 142 C 401 148, 415 144, 432 128"/>
+    <path pathLength="100" class="pen stroke-gnet" d="M 480 104 C 470 90, 442 92, 432 116 C 424 134, 438 147, 456 142 C 470 138, 478 120, 482 102 C 474 132, 466 164, 454 185 C 444 199, 424 195, 424 181 C 424 165, 452 150, 504 124 C 512 115, 518 102, 520 97 C 514 114, 508 130, 504 142 C 515 120, 533 97, 548 97 C 559 97, 553 120, 547 140 C 545 147, 558 146, 574 130 C 589 120, 612 109, 611 98 C 610 88, 590 89, 579 109 C 569 128, 580 146, 601 143 C 616 141, 628 131, 638 118 C 648 99, 659 74, 668 54 C 659 83, 646 118, 642 138 C 640 147, 656 146, 675 130"/>
+    <path pathLength="100" class="pen stroke-o" d="M 726 104 C 716 90, 688 92, 679 116 C 672 135, 687 148, 707 142 C 723 137, 732 118, 726 104 C 722 96, 735 108, 756 97"/>
+    <path pathLength="100" class="pen stroke-tbar" stroke-width="4.0" d="M 630 81 C 656 76, 686 71, 718 68"/>
+  </g>
+
+  <!-- Tie crimson-rose underline swash -->
+  <path pathLength="100" class="pen stroke-swash" d="M 184 176 C 310 160, 515 158, 756 164" stroke="url(#accentDark)" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Crimson period accent -->
+  <circle class="seal" cx="769" cy="134" r="3.4" fill="#d25b6f"/>
+
+  <!-- Monospace subtitle using '/' separators -->
+  <text x="460" y="220" text-anchor="middle" class="subtitle">
+    FULL-STACK ENGINEER <tspan class="slash">/</tspan> AI &amp; ALGORITHMS <tspan class="slash">/</tspan> SICHUAN, CHINA
+  </text>
+</svg>
